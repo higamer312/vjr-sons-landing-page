@@ -1,18 +1,24 @@
-# VJR & Sons — Landing Page
+# VJR & Sons Site Services: landing page
 
-Static, dependency-free landing page for VJR & Sons site services.
-Open `index.html` directly, or serve the folder with any static host
-(GitHub Pages, Netlify, Vercel, Cloudflare Pages).
+Static, dependency-free site for VJR Sons Site Services, LLC.
+Live on GitHub Pages: https://higamer312.github.io/vjr-sons-landing-page/
+
+The original design is preserved on the `v1-original` branch.
 
 ## Structure
-- `index.html` — page markup (hero, services, process, who we serve, about, quote form, footer)
-- `css/styles.css` — all styles; colours and fonts are CSS variables at the top
-- `js/main.js` — mobile menu, scroll reveals, quote form
+- `index.html`: page markup (hero site plan, facts strip, services, recent work, process, reviews, about, quote form)
+- `css/styles.css`: all styles; colors and font are CSS variables at the top
+- `js/main.js`: business details config, mobile menu, quote form
 - `assets/favicon.svg`
 
-## Before launch: fill in real details
-- **Phone, email, service area** — the `data-placeholder` items in the Quote section of `index.html`
-- **Quote inbox** — `QUOTE_EMAIL` at the top of `js/main.js`. The form opens a pre-filled email;
-  swap in a form backend (Formspree, Netlify Forms, etc.) if you want submissions without the user's mail app.
-- **Copy** — check services and the About section against what the business actually offers
-- **Photos** — the hero and "Who we serve" tiles use drawn placeholders; replace them with real job-site photos when available
+## Filling in real details
+Everything below is hidden on the live site until it's filled in, so nothing fake ever shows.
+
+- **Phone, email, license, insurance, service area**: edit the `SITE` block at the top of `js/main.js`.
+  The email is also where quote requests go; until it's set, the form tells visitors requests aren't set up yet.
+- **Recent work**: put job photos in `assets/projects/` and add a `<figure class="project">` per job inside
+  `.project-grid` in `index.html` (an example is in the comment there). The section appears once it has one.
+- **Reviews**: add a `<blockquote class="review">` per review inside `.review-grid`. Real reviews only, with the
+  client's permission. The section appears once it has one.
+- **Form backend**: the form opens a pre-filled email. Swap in Formspree, Netlify Forms or similar to receive
+  requests without the visitor's mail app.

@@ -1,6 +1,33 @@
 (() => {
-  // Where quote requests go. Set this to the business inbox before launch.
-  const QUOTE_EMAIL = "info@example.com";
+  // ---------------------------------------------------------------
+  // Business details. Anything left as "" stays hidden on the site,
+  // so nothing fake or half-finished ever shows. Fill these in as
+  // you get them and push: the matching rows appear automatically.
+  // ---------------------------------------------------------------
+  const SITE = {
+    phone: "",       // e.g. "(352) 555-0142"
+    email: "",       // e.g. "office@vjrandsons.com"  (also where quote requests go)
+    license: "",     // e.g. "CGC1234567" or your county license number
+    insurance: "",   // e.g. "General liability and workers' comp"
+    area: "Florida", // e.g. "Central Florida: Lake, Sumter and Marion counties"
+  };
+
+  const fill = (key, value) => {
+    document.querySelectorAll(`[data-slot="${key}"]`).forEach((el) => {
+      el.textContent = value;
+      if (el.tagName === "A") {
+        el.href = key === "phone" ? `tel:${value.replace(/[^\d+]/g, "")}` : `mailto:${value}`;
+        el.hidden = false;
+      }
+    });
+    document.querySelectorAll(`[data-slot-row="${key}"]`).forEach((el) => { el.hidden = false; });
+  };
+  Object.entries(SITE).forEach(([key, value]) => { if (value) fill(key, value); });
+
+  // Optional sections (projects, reviews) appear once they contain real entries.
+  document.querySelectorAll("[data-slot-section]").forEach((section) => {
+    if (section.querySelector(".project, .review")) section.hidden = false;
+  });
 
   // Sticky nav border
   const nav = document.querySelector(".nav");
@@ -20,22 +47,6 @@
   links.addEventListener("click", (e) => { if (e.target.closest("a")) setMenu(false); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") setMenu(false); });
 
-  // Reveal on scroll
-  const items = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-in");
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
-    items.forEach((el) => io.observe(el));
-  } else {
-    items.forEach((el) => el.classList.add("is-in"));
-  }
-
   // Footer year
   document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -51,8 +62,12 @@
     if (!name.value.trim()) { name.setAttribute("aria-invalid", "true"); ok = false; }
     if (!/^\S+@\S+\.\S+$/.test(email.value.trim())) { email.setAttribute("aria-invalid", "true"); ok = false; }
     if (!ok) {
-      status.textContent = "Please add your name and a valid email.";
+      status.textContent = "Add your name and a valid email to send the request.";
       form.querySelector('[aria-invalid="true"]').focus();
+      return;
+    }
+    if (!SITE.email) {
+      status.textContent = "Online requests aren't set up yet. Please check back soon.";
       return;
     }
     const services = [...form.querySelectorAll('input[name="services"]:checked')].map((i) => i.value);
@@ -66,7 +81,7 @@
       form.elements.details.value.trim(),
     ].join("\n");
     const subject = `Quote request from ${name.value.trim()}`;
-    window.location.href = `mailto:${QUOTE_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     status.textContent = "Opening your email app to send the request.";
   });
 })();
