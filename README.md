@@ -3,10 +3,10 @@
 Static, dependency-free site for VJR Sons Site Services, LLC.
 Live on GitHub Pages: https://higamer312.github.io/vjr-sons-landing-page/
 
-The original design is preserved on the `v1-original` branch.
+Uses the original warm look (from the `v1-original` branch) with the redesign's features: hidden-until-filled business details, trust strip, recent work and reviews slots.
 
 ## Structure
-- `index.html`: page markup (hero site plan, facts strip, services, recent work, process, reviews, about, quote form)
+- `index.html`: page markup (contour hero, trust strip, services, statement, recent work, process, who we serve, reviews, about, quote form)
 - `css/styles.css`: all styles; colors and font are CSS variables at the top
 - `js/main.js`: business details config, mobile menu, quote form
 - `assets/favicon.svg`

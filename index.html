@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>VJR &amp; Sons Site Services | Excavation, Grading &amp; Site Work in Florida</title>
   <meta name="description" content="VJR Sons Site Services, LLC is a family-owned Florida site work contractor: excavation, grading and drainage, site utilities, demolition, land clearing and hauling.">
-  <meta name="theme-color" content="#1e4a38">
+  <meta name="theme-color" content="#f3efe7">
   <meta property="og:title" content="VJR &amp; Sons Site Services">
-  <meta property="og:description" content="Family-owned site work in Florida: excavation, grading, utilities, demolition, land clearing and hauling.">
+  <meta property="og:description" content="Excavation, grading, utilities, demolition and land clearing. Ground work, done right.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <script type="application/ld+json">
   {
@@ -29,14 +29,15 @@
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav" id="top">
-    <div class="wrap nav__inner">
-      <a class="wordmark" href="#top" aria-label="VJR and Sons, home">VJR&nbsp;&amp;&nbsp;Sons</a>
+    <div class="nav__inner">
+      <a class="wordmark" href="#top" aria-label="VJR and Sons, home">VJR <span>&amp;</span> Sons</a>
       <nav class="nav__links" id="nav-links" aria-label="Primary">
         <a href="#services">Services</a>
-        <a href="#process">How we work</a>
+        <a href="#process">Process</a>
+        <a href="#clients">Who we serve</a>
         <a href="#about">About</a>
         <a class="nav__phone" data-slot="phone" href="#" hidden></a>
-        <a class="btn btn--pine btn--sm" href="#quote">Request a quote</a>
+        <a class="btn btn--dark btn--sm" href="#quote">Get a quote</a>
       </nav>
       <button class="nav__toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
         <span></span><span></span>
@@ -45,146 +46,135 @@
   </header>
 
   <main id="main">
-    <!-- HERO: the site-plan drawing is the one bold element on the page -->
+    <!-- HERO -->
     <section class="hero">
-      <div class="wrap hero__grid">
-        <div class="hero__copy">
-          <h1 class="display">Site work for Florida builds.</h1>
-          <p class="hero__lede">We clear, dig, grade and run utilities so your lot is ready for the foundation. Family owned. One crew from first stake to final grade.</p>
-          <div class="hero__cta">
-            <a class="btn btn--pine" href="#quote">Request a quote</a>
-            <a class="btn btn--ghost" href="#services">See our services</a>
-          </div>
+      <div class="wrap">
+        <p class="eyebrow reveal">Florida site services · Family run</p>
+        <h1 class="display reveal">Ground work,<br><em>done right.</em></h1>
+        <p class="hero__spec reveal">Excavation. Grading. Utilities. Demolition.</p>
+        <div class="hero__cta reveal">
+          <a class="btn btn--dark" href="#quote">Get a quote</a>
+          <a class="link-arrow" href="#services">Explore services</a>
         </div>
-
-        <figure class="plan" aria-label="Drawing of a residential lot prepared for building: trees marked for clearing, contour lines, a graded building pad, and water and sewer lines run from the street.">
-          <svg viewBox="0 0 640 560" aria-hidden="true">
-            <defs>
-              <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-                <path d="M20 0H0V20" fill="none" stroke="#15222c" stroke-opacity=".06" stroke-width="1"/>
-              </pattern>
-              <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-                <line x1="0" y1="0" x2="0" y2="10" stroke="#1e4a38" stroke-width="1.6" stroke-opacity=".55"/>
-              </pattern>
-            </defs>
-            <rect width="640" height="560" fill="#fbfcfb"/>
-            <rect width="640" height="560" fill="url(#grid)"/>
-
-            <!-- street -->
-            <rect x="0" y="486" width="640" height="74" fill="#e6eaec"/>
-            <line x1="0" y1="523" x2="640" y2="523" stroke="#15222c" stroke-opacity=".35" stroke-dasharray="18 12" stroke-width="2"/>
-            <text class="plan__label" x="24" y="548">Street</text>
-
-            <!-- contours -->
-            <g class="draw contours" fill="none" stroke="#15222c" stroke-opacity=".32" stroke-width="1.2">
-              <path d="M40 120 C 160 90, 260 150, 380 118 S 560 80, 600 100"/>
-              <path d="M40 190 C 170 160, 270 220, 390 186 S 560 150, 600 168"/>
-              <path d="M40 262 C 180 232, 280 292, 400 256 S 560 222, 600 238"/>
-              <path d="M40 334 C 190 306, 290 362, 410 328 S 560 296, 600 310"/>
-              <path d="M40 406 C 200 380, 300 432, 420 400 S 560 370, 600 382"/>
-            </g>
-            <g class="plan__elev">
-              <text x="46" y="112">18</text><text x="46" y="182">17</text><text x="46" y="254">16</text><text x="46" y="326">15</text><text x="46" y="398">14</text>
-            </g>
-
-            <!-- existing trees: x = to be cleared -->
-            <g class="trees" fill="none" stroke="#1e4a38" stroke-width="1.5">
-              <circle cx="110" cy="150" r="22"/><circle cx="160" cy="214" r="17"/>
-              <circle cx="520" cy="150" r="24"/><circle cx="470" cy="430" r="18"/>
-              <circle cx="300" cy="140" r="16"/><circle cx="120" cy="420" r="20"/>
-              <path d="M290 130 l20 20 M310 130 l-20 20 M460 420 l20 20 M480 420 l-20 20 M150 204 l20 20 M170 204 l-20 20" stroke="#e8457f" stroke-width="2"/>
-            </g>
-
-            <!-- property line -->
-            <path class="draw" d="M30 470 L30 40 L610 40 L610 470" fill="none" stroke="#15222c" stroke-width="2" stroke-dasharray="22 6 4 6"/>
-
-            <!-- building pad -->
-            <g class="pad">
-              <rect x="220" y="200" width="220" height="150" fill="url(#hatch)" stroke="#1e4a38" stroke-width="2.5"/>
-              <rect x="268" y="258" width="124" height="34" fill="#fbfcfb"/>
-              <text class="plan__label plan__label--pad" x="330" y="273" text-anchor="middle">Building pad</text>
-              <text class="plan__label" x="330" y="287" text-anchor="middle">FFE 16.50</text>
-            </g>
-
-            <!-- driveway -->
-            <path d="M380 350 L380 486 L432 486 L432 350" fill="#e6eaec" stroke="#15222c" stroke-opacity=".5" stroke-width="1.5"/>
-
-            <!-- utilities -->
-            <g class="draw utils" fill="none" stroke-width="2">
-              <path d="M260 486 L260 350" stroke="#2a6ea6" stroke-dasharray="10 5"/>
-              <path d="M320 486 L320 350" stroke="#15222c" stroke-dasharray="3 4"/>
-            </g>
-            <g class="plan__util">
-              <text x="248" y="430" text-anchor="end">W</text>
-              <text x="332" y="430">S</text>
-            </g>
-
-            <!-- survey stakes at pad corners -->
-            <g class="stakes">
-              <g transform="translate(220 200)"><circle r="7" fill="#e8457f"/><path d="M-12 0h24M0 -12v24" stroke="#15222c" stroke-width="1.2"/></g>
-              <g transform="translate(440 200)"><circle r="7" fill="#e8457f"/><path d="M-12 0h24M0 -12v24" stroke="#15222c" stroke-width="1.2"/></g>
-              <g transform="translate(220 350)"><circle r="7" fill="#e8457f"/><path d="M-12 0h24M0 -12v24" stroke="#15222c" stroke-width="1.2"/></g>
-              <g transform="translate(440 350)"><circle r="7" fill="#e8457f"/><path d="M-12 0h24M0 -12v24" stroke="#15222c" stroke-width="1.2"/></g>
-            </g>
-
-            <!-- north arrow -->
-            <g transform="translate(570 88)" class="north">
-              <circle r="20" fill="none" stroke="#15222c" stroke-width="1.2"/>
-              <path d="M0 -16 L7 8 L0 3 L-7 8 Z" fill="#15222c"/>
-              <text class="plan__label" y="38" text-anchor="middle">N</text>
-            </g>
-          </svg>
-
-          <figcaption class="titleblock">
-            <span class="titleblock__firm">VJR &amp; Sons Site Services</span>
-            <span>Lot prep: clear, grade, utilities</span>
-          </figcaption>
-        </figure>
+      </div>
+      <div class="hero__media reveal" role="img" aria-label="Topographic contour lines over a graded site">
+        <svg viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#d9cfbd"/>
+              <stop offset="1" stop-color="#b9a68a"/>
+            </linearGradient>
+          </defs>
+          <rect width="1600" height="760" fill="url(#sky)"/>
+          <g fill="none" stroke="#f3efe7" stroke-opacity=".55" stroke-width="1.4" class="contours">
+            <path d="M-50 620 C 250 540, 420 660, 700 590 S 1150 470, 1650 560"/>
+            <path d="M-50 570 C 260 490, 430 610, 710 540 S 1160 420, 1650 510"/>
+            <path d="M-50 520 C 270 440, 440 560, 720 490 S 1170 370, 1650 460"/>
+            <path d="M-50 470 C 280 390, 450 510, 730 440 S 1180 320, 1650 410"/>
+            <path d="M-50 420 C 290 340, 460 460, 740 390 S 1190 270, 1650 360"/>
+            <path d="M-50 370 C 300 290, 470 410, 750 340 S 1200 220, 1650 310"/>
+            <path d="M-50 320 C 310 240, 480 360, 760 290 S 1210 170, 1650 260"/>
+            <path d="M-50 270 C 320 190, 490 310, 770 240 S 1220 120, 1650 210"/>
+            <path d="M-50 220 C 330 140, 500 260, 780 190 S 1230 70, 1650 160"/>
+            <path d="M-50 170 C 340 90, 510 210, 790 140 S 1240 20, 1650 110"/>
+          </g>
+          <!-- graded pad -->
+          <path d="M0 760 L0 650 L520 650 L640 600 L1600 600 L1600 760 Z" fill="#6f5a43"/>
+          <path d="M0 650 L520 650 L640 600 L1600 600" fill="none" stroke="#f3efe7" stroke-opacity=".7" stroke-width="2" stroke-dasharray="10 10"/>
+          <rect x="0" y="690" width="1600" height="70" fill="#5a4836"/>
+          <!-- survey stakes -->
+          <g stroke="#f3efe7" stroke-width="3">
+            <line x1="300" y1="650" x2="300" y2="610"/><line x1="900" y1="600" x2="900" y2="560"/><line x1="1300" y1="600" x2="1300" y2="560"/>
+          </g>
+          <g fill="#e2673a"><rect x="292" y="606" width="16" height="8"/><rect x="892" y="556" width="16" height="8"/><rect x="1292" y="556" width="16" height="8"/></g>
+        </svg>
+        <div class="hero__tag">
+          <span>Stage</span><strong>Finish grade</strong>
+        </div>
       </div>
     </section>
 
     <!-- TRUST FACTS. License and insurance rows stay hidden until filled in js/main.js -->
-    <section class="facts" aria-label="About the business">
+    <section class="trust" aria-label="About the business">
       <div class="wrap">
-        <dl class="facts__list">
+        <dl class="trust__list">
           <div><dt>Registered business</dt><dd>VJR Sons Site Services, LLC</dd></div>
           <div><dt>Service area</dt><dd data-slot="area">Florida</dd></div>
           <div><dt>Ownership</dt><dd>Family owned and operated</dd></div>
-          <div><dt>Quotes</dt><dd>Written and line-item, before work starts</dd></div>
+          <div><dt>Quotes</dt><dd>Written and line-item, up front</dd></div>
           <div data-slot-row="license" hidden><dt>License</dt><dd data-slot="license"></dd></div>
           <div data-slot-row="insurance" hidden><dt>Insurance</dt><dd data-slot="insurance"></dd></div>
         </dl>
       </div>
     </section>
 
+    <!-- INTRO -->
+    <section class="intro">
+      <div class="wrap wrap--narrow">
+        <p class="lede reveal">Every build starts below the surface. VJR &amp; Sons prepares the ground so everything that follows goes up straight, drains right and lasts. One crew, from first stake to final grade.</p>
+      </div>
+    </section>
+
     <!-- SERVICES -->
-    <section class="section services" id="services">
+    <section class="services" id="services">
       <div class="wrap">
-        <div class="section__head">
-          <h2 class="h2">What we do</h2>
-          <p class="section__intro">Everything that happens to a lot before the foundation goes in, handled by one crew with our own equipment.</p>
-        </div>
-        <ul class="service-list">
-          <li><h3>Excavation</h3><p>Foundations, footings, basements and trenching, dug to plan and to depth.</p></li>
-          <li><h3>Grading and drainage</h3><p>Rough and finish grading, building pads and swales that move water where it belongs.</p></li>
-          <li><h3>Site utilities</h3><p>Water, sewer and storm lines, laid, bedded and backfilled ready for inspection.</p></li>
-          <li><h3>Demolition</h3><p>Structures, slabs and driveways taken down safely and cleared off site.</p></li>
-          <li><h3>Land clearing</h3><p>Trees, brush and stumps removed to open up a lot for building.</p></li>
-          <li><h3>Hauling and materials</h3><p>Fill dirt, gravel and stone delivered. Spoils and debris hauled away.</p></li>
-        </ul>
+        <header class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2 class="h2 reveal">What we do.</h2>
+        </header>
+        <ol class="service-grid">
+          <li class="service reveal">
+            <span class="service__num">01</span>
+            <h3>Excavation</h3>
+            <p>Foundations, basements, footings and trenching, dug to plan and to depth.</p>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">02</span>
+            <h3>Grading &amp; drainage</h3>
+            <p>Rough and finish grading, building pads and slopes that move water where it belongs.</p>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">03</span>
+            <h3>Site utilities</h3>
+            <p>Water, sewer and storm lines, laid, bedded and backfilled for inspection.</p>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">04</span>
+            <h3>Demolition</h3>
+            <p>Structures, slabs and driveways taken down safely and cleared off site.</p>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">05</span>
+            <h3>Land clearing</h3>
+            <p>Trees, brush and stumps removed to open up lots for building.</p>
+          </li>
+          <li class="service reveal">
+            <span class="service__num">06</span>
+            <h3>Hauling &amp; materials</h3>
+            <p>Fill dirt, gravel and stone delivered. Spoils and debris hauled away.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement">
+      <div class="wrap">
+        <p class="display display--md reveal">Clear it. Dig it.<br>Grade it. <em>Build on it.</em></p>
       </div>
     </section>
 
     <!-- PROJECTS: hidden until real photos are added. See README. -->
-    <section class="section projects" id="projects" data-slot-section="projects" hidden>
+    <section class="projects" id="projects" data-slot-section="projects" hidden>
       <div class="wrap">
-        <div class="section__head">
-          <h2 class="h2">Recent work</h2>
-        </div>
+        <header class="section-head">
+          <p class="eyebrow">Recent work</p>
+          <h2 class="h2 reveal">From the field.</h2>
+        </header>
         <div class="project-grid">
           <!--
           Add one <figure> per job, with a real photo from that job:
-          <figure class="project">
+          <figure class="project reveal">
             <img src="assets/projects/example.jpg" alt="Graded building pad with silt fence, ready for foundation" loading="lazy">
             <figcaption><strong>New home lot prep</strong><span>Town, FL</span></figcaption>
           </figure>
@@ -193,32 +183,77 @@
       </div>
     </section>
 
-    <!-- PROCESS: a real sequence, so it is numbered -->
-    <section class="section process" id="process">
+    <!-- PROCESS -->
+    <section class="process" id="process">
       <div class="wrap">
-        <div class="section__head">
-          <h2 class="h2">How we work</h2>
-          <p class="section__intro">You know the scope and the price before any equipment shows up.</p>
-        </div>
+        <header class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 class="h2 reveal">Four steps. No surprises.</h2>
+        </header>
         <ol class="steps">
-          <li><span class="steps__n">1</span><h3>Site visit</h3><p>We walk the lot, review your plans and check access, soil and grade.</p></li>
-          <li><span class="steps__n">2</span><h3>Written quote</h3><p>A line-item estimate, so you know exactly what is included.</p></li>
-          <li><span class="steps__n">3</span><h3>The work</h3><p>Our crew and equipment on your schedule, with updates as we go.</p></li>
-          <li><span class="steps__n">4</span><h3>Handoff</h3><p>Final grade checked, site cleaned up and ready for the next trade.</p></li>
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Walk the site</h3>
+            <p>We visit, review your plans and look at access, soil and grade.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Clear quote</h3>
+            <p>A written, line-item estimate. You know the scope before we start.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Do the work</h3>
+            <p>Our crew and equipment on your schedule, with updates as we go.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Hand it off</h3>
+            <p>Final grade checked, site cleaned up and ready for the next trade.</p>
+          </li>
         </ol>
       </div>
     </section>
 
-    <!-- REVIEWS: hidden until you have real ones. See README. -->
-    <section class="section reviews" data-slot-section="reviews" hidden>
+    <!-- CLIENTS TILE GRID -->
+    <section class="clients" id="clients">
       <div class="wrap">
-        <div class="section__head">
-          <h2 class="h2">What clients say</h2>
+        <header class="section-head">
+          <p class="eyebrow">Who we serve</p>
+          <h2 class="h2 reveal">Built for every kind of build.</h2>
+        </header>
+        <div class="tiles">
+          <a class="tile tile--a reveal" href="#quote">
+            <div class="tile__art" aria-hidden="true"></div>
+            <div class="tile__body"><h3>General contractors</h3><p>A dependable site sub who shows up on schedule.</p><span class="link-arrow">Work with us</span></div>
+          </a>
+          <a class="tile tile--b reveal" href="#quote">
+            <div class="tile__art" aria-hidden="true"></div>
+            <div class="tile__body"><h3>Developers</h3><p>Lots and subdivisions prepped for vertical construction.</p><span class="link-arrow">Plan a project</span></div>
+          </a>
+          <a class="tile tile--c reveal" href="#quote">
+            <div class="tile__art" aria-hidden="true"></div>
+            <div class="tile__body"><h3>Homeowners</h3><p>Additions, driveways, drainage fixes and new homes.</p><span class="link-arrow">Start your project</span></div>
+          </a>
+          <a class="tile tile--d reveal" href="#quote">
+            <div class="tile__art" aria-hidden="true"></div>
+            <div class="tile__body"><h3>Commercial &amp; public</h3><p>Parking lots, pads and utility work for larger sites.</p><span class="link-arrow">Request a bid</span></div>
+          </a>
         </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS: hidden until you have real ones. See README. -->
+    <section class="reviews" data-slot-section="reviews" hidden>
+      <div class="wrap">
+        <header class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2 class="h2 reveal">What clients say.</h2>
+        </header>
         <div class="review-grid">
           <!--
           Only real reviews, with the client's permission:
-          <blockquote class="review">
+          <blockquote class="review reveal">
             <p>“Exact words from the client.”</p>
             <footer>First name, Town, FL</footer>
           </blockquote>
@@ -227,20 +262,19 @@
       </div>
     </section>
 
-    <!-- ABOUT + WHO WE SERVE -->
-    <section class="section about" id="about">
+    <!-- ABOUT -->
+    <section class="about" id="about">
       <div class="wrap about__grid">
         <div>
-          <h2 class="h2">The family name is on every job</h2>
+          <p class="eyebrow">About</p>
+          <h2 class="h2 reveal">A family name<br>on every job.</h2>
         </div>
-        <div class="about__copy">
-          <p>VJR &amp; Sons is a family-owned site work company in Florida. The name on the truck is the name on the work, so we treat every site like our own: careful with your property, honest about scope and straight with the schedule.</p>
-          <h3 class="about__sub">Who we work with</h3>
-          <ul class="serve">
-            <li><strong>General contractors</strong>A site sub who shows up when the schedule says.</li>
-            <li><strong>Developers</strong>Lots and subdivisions prepped for vertical construction.</li>
-            <li><strong>Homeowners</strong>New homes, additions, driveways and drainage fixes.</li>
-            <li><strong>Commercial sites</strong>Pads, parking areas and utility work.</li>
+        <div class="about__copy reveal">
+          <p>VJR &amp; Sons is a family-owned site work company in Florida. The name on the truck is the name on the work, so we treat every site like it's our own: careful with your property, honest about scope and straight with the schedule.</p>
+          <ul class="facts">
+            <li><strong>One crew</strong><span>Start to finish, no hand-offs</span></li>
+            <li><strong>Our equipment</strong><span>Excavators, loaders, dozers and trucks</span></li>
+            <li><strong>Written quotes</strong><span>Line-item, before work starts</span></li>
           </ul>
         </div>
       </div>
@@ -250,8 +284,9 @@
     <section class="quote" id="quote">
       <div class="wrap quote__grid">
         <div class="quote__intro">
-          <h2 class="h2">Request a quote</h2>
-          <p>Tell us about the site and what it needs. We'll get back to you to set up a site visit.</p>
+          <p class="eyebrow eyebrow--light">Get a quote</p>
+          <h2 class="h2 h2--light">Tell us about<br>your site.</h2>
+          <p>Send a few details and we'll get back to you to set up a site visit.</p>
           <dl class="contact">
             <div data-slot-row="phone" hidden><dt>Call</dt><dd><a data-slot="phone" href="#"></a></dd></div>
             <div data-slot-row="email" hidden><dt>Email</dt><dd><a data-slot="email" href="#"></a></dd></div>
@@ -269,15 +304,15 @@
             <legend>Services needed</legend>
             <div class="chips">
               <label><input type="checkbox" name="services" value="Excavation"><span>Excavation</span></label>
-              <label><input type="checkbox" name="services" value="Grading and drainage"><span>Grading</span></label>
+              <label><input type="checkbox" name="services" value="Grading & drainage"><span>Grading</span></label>
               <label><input type="checkbox" name="services" value="Site utilities"><span>Utilities</span></label>
               <label><input type="checkbox" name="services" value="Demolition"><span>Demolition</span></label>
               <label><input type="checkbox" name="services" value="Land clearing"><span>Clearing</span></label>
-              <label><input type="checkbox" name="services" value="Hauling and materials"><span>Hauling</span></label>
+              <label><input type="checkbox" name="services" value="Hauling & materials"><span>Hauling</span></label>
             </div>
           </fieldset>
           <div class="field"><label for="f-details">Project details</label><textarea id="f-details" name="details" rows="4" placeholder="Scope, timeline, anything we should know"></textarea></div>
-          <button class="btn btn--paper" type="submit">Send request</button>
+          <button class="btn btn--light" type="submit">Send request</button>
           <p class="form__status" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -287,19 +322,20 @@
   <footer class="footer">
     <div class="wrap footer__grid">
       <div>
-        <a class="wordmark" href="#top">VJR&nbsp;&amp;&nbsp;Sons</a>
-        <p>Site work for Florida builds.</p>
+        <a class="wordmark" href="#top">VJR <span>&amp;</span> Sons</a>
+        <p class="footer__tag">Site services. Ground work, done right.</p>
       </div>
       <nav aria-label="Footer">
         <a href="#services">Services</a>
-        <a href="#process">How we work</a>
+        <a href="#process">Process</a>
+        <a href="#clients">Who we serve</a>
         <a href="#about">About</a>
-        <a href="#quote">Request a quote</a>
+        <a href="#quote">Get a quote</a>
       </nav>
     </div>
     <div class="wrap footer__legal">
-      <p>© <span id="year">2026</span> VJR Sons Site Services, LLC<span data-slot-row="license" hidden>. License <span data-slot="license"></span></span></p>
-      <a href="#top">Back to top</a>
+      <p>© <span id="year">2026</span> VJR Sons Site Services, LLC<span data-slot-row="license" hidden>. License <span data-slot="license"></span></span>. All rights reserved.</p>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
 
